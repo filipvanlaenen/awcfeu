@@ -1917,6 +1917,7 @@ areaConfigurations:
     - "IT008+IT014"
     - "IT032+IT033"
     - "IT034"
+    - "IT028+IT035"
   elections:
     european:
       dates:

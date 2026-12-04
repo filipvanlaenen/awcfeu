@@ -1182,6 +1182,7 @@ areaConfigurations:
     - "2019-11-10"
     - "2023-07-23"
     - "2026-11-29"
+    - "≤2030-11"
     properNames:
       es: "Congreso de los Diputados"
     translatedNames:
@@ -1210,6 +1211,7 @@ areaConfigurations:
     - "2019-11-10"
     - "2023-07-23"
     - "2026-11-29"
+    - "≤2030-11"
     properNames:
       es: "Senado"
     translatedNames:

@@ -2972,6 +2972,7 @@ areaConfigurations:
     - "RU008"
     - "RU009"
     - "RU010"
+    - "RU011"
   electedBodies:
   - id: "sd"
     electionDates:

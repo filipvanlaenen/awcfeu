@@ -1920,6 +1920,7 @@ areaConfigurations:
     - "IT032+IT033"
     - "IT034"
     - "IT028+IT035"
+    - "IT036"
   elections:
     european:
       dates:
@@ -2142,6 +2143,7 @@ areaConfigurations:
     - "LT016"
     - "LT017"
     - "LT018"
+    - "LT019"
   elections:
     european:
       dates:

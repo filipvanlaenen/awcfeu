@@ -2818,6 +2818,7 @@ areaConfigurations:
     - "RO024"
     - "RO025"
     - "RO026"
+    - "RO027"
   elections:
     european:
       dates:

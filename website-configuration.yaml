@@ -1053,18 +1053,45 @@ areaConfigurations:
     - "EE012"
     - "EE013"
     - "EE014"
-  elections:
-    european:
-      dates:
-        1: "2004-06-13"
-        2: "2009-06-07"
-        3: "2014-05-25"
-        4: "2019-05-26"
-        5: "2024-06-09"
-        6: "≈2029-06"
-    national:
-      dates:
-        0: "≤2027-03-07"
+  electedBodies:
+  - id: "sa"
+    electionDates:
+    - "1992"
+    - "1995"
+    - "1999"
+    - "2003-03-02"
+    - "2007-03-04"
+    - "2011-03-06"
+    - "2015-03-01"
+    - "2019-03-03"
+    - "2023-03-05"
+    - "2027-03-07"
+    properNames:
+      et: "Riigikogu"
+    translatedNames:
+      de: "Staatsversammlung"
+      en: "State Assembly"
+      eo: "Ŝtato Asembleo"
+      fr: "Assemblée d’État"
+      nl: "Staatsvergadering"
+      no: "Statsforsamlingen"
+  - id: "ep"
+    electionDates:
+    - "2004-06-13"
+    - "2009-06-07"
+    - "2014-05-25"
+    - "2019-05-26"
+    - "2024-06-09"
+    - "≈2029-06"
+    properNames:
+      et: "Euroopa Parlament"
+    translatedNames:
+      de: "Europäisches Parlament"
+      en: "European Parliament"
+      eo: "Eŭropa Parlamento"
+      fr: "Parlement européen"
+      nl: "Europees Parlement"
+      no: "Europaparlamentet"
   translations:
     de: "Estland"
     en: "Estonia"

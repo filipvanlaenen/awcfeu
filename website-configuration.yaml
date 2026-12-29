@@ -1282,17 +1282,17 @@ areaConfigurations:
 - areaCode: "fi"
   csvConfiguration:
     electoralListIds:
-    - "FI003"
-    - "FI001"
-    - "FI006"
-    - "FI002"
-    - "FI004"
-    - "FI005"
-    - "FI007"
-    - "FI008"
-    - "FI009"
-    - "FI010"
-    - "FI011"
+    - "FI190601"
+    - "FI191801"
+    - "FI199501"
+    - "FI189901"
+    - "FI198701"
+    - "FI199001"
+    - "FI190602"
+    - "FI195801"
+    - "FI201701"
+    - "FI201801"
+    - "FI202001"
   elections:
     european:
       dates:
